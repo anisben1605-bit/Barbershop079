@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "barbershop079",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
